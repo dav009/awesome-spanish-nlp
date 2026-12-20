@@ -77,6 +77,7 @@ Curated list of Linguistic Resources for doing Spanish NLP & CL.
 - [DBpedia Spanish Entities Titles](http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/es/labels_es.nt.bz2)
 - [DBpedia Spanish Abstracts](http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/es/short_abstracts_es.nt.bz2)
 - [Conshuga - Galician Verb conjugator](http://gramatica.usc.es/pln/tools/conjugador/download.html)
+- [Alfa 1 - Bilingual Spanish/English Language Model](https://huggingface.co/alvar-legaz/Alfa-1-0.5B) - 0.5B model pretrained from scratch with Spanish as its main language; open weights (Apache 2.0) and [technical report](https://arxiv.org/abs/2612.14880).
 
 ## Contribute
 
